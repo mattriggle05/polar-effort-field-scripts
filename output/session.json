@@ -1,0 +1,32 @@
+{
+  "hand": "right",
+  "fingers": [
+    "pinky",
+    "ring",
+    "middle",
+    "index",
+    "thumb"
+  ],
+  "files": {
+    "pinky": {
+      "bin": "pinky.bin",
+      "meta": "pinky.json"
+    },
+    "ring": {
+      "bin": "ring.bin",
+      "meta": "ring.json"
+    },
+    "middle": {
+      "bin": "middle.bin",
+      "meta": "middle.json"
+    },
+    "index": {
+      "bin": "index.bin",
+      "meta": "index.json"
+    },
+    "thumb": {
+      "bin": "thumb.bin",
+      "meta": "thumb.json"
+    }
+  }
+}

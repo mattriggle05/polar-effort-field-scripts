@@ -1,0 +1,13 @@
+{
+  "finger": "thumb",
+  "hand": "right",
+  "width": 111,
+  "height": 110,
+  "origin_x": -52.9,
+  "origin_y": -45.5,
+  "resolution": 1.0,
+  "dtype": "float32",
+  "layout": "row_major",
+  "effort_min": 1e-06,
+  "effort_max": 1.0
+}

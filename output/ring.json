@@ -1,0 +1,13 @@
+{
+  "finger": "ring",
+  "hand": "right",
+  "width": 92,
+  "height": 73,
+  "origin_x": 3.7,
+  "origin_y": 47.6,
+  "resolution": 1.0,
+  "dtype": "float32",
+  "layout": "row_major",
+  "effort_min": 0.000211,
+  "effort_max": 1.0
+}
